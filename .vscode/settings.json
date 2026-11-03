@@ -1,0 +1,24 @@
+{
+  "nix.serverPath": "nixd",
+  "nix.enableLanguageServer": true,
+  "nix.serverSettings": {
+    "nixd": {
+      "formatting": {
+        "command": [ "nixfmt" ]
+      }
+    }
+  },
+  "nix.hiddenLanguageServerErrors": [
+    "textDocument/hover",
+    "textDocument/definition"
+  ],
+  "[nix]": {
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+    "editor.defaultFormatter": "jnoortheen.nix-ide"
+  },
+  "files.exclude": {
+    ".direnv": true,
+    "flake.lock": true
+  }
+}
